@@ -1,0 +1,69 @@
+body {
+    background-color: black;
+    color: white
+}
+
+.div_mercedes {
+    /* padding-left: 40px; */
+    align-items: end;    
+}
+
+.navbar {
+    /* border-bottom: 1px solid gray; */
+}
+
+.nav a {
+    text-decoration: none;
+    color: white; 
+}
+
+li .nav-link {
+    font-size: 1.7rem;
+    padding-right: 3.5rem;
+}
+
+
+main {
+    margin-top: 5rem;
+}
+
+.border {
+    border: 0.7px solid gray !important;
+}
+
+.spare-category-grid {
+    padding: 4rem;
+}
+
+.spare-category-col {
+    padding-left: 2rem; 
+    padding-right: 2rem; 
+}
+
+
+.spare-category-col {
+    text-align: center;
+}
+
+/* Blog */
+
+.scroll-x-container {
+    overflow-x: scroll;
+}
+
+.carousel {
+    margin-top: 6rem;
+}
+
+.card {
+    color: white;
+    background-color: transparent;
+    height: 16rem;
+    border: 1px solid white;
+    text-align: center;
+}
+
+.card-blog {
+    height: 16rem;
+    width: 20rem;
+}
