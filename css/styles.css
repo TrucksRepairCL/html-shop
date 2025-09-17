@@ -3,13 +3,91 @@ body {
     color: white
 }
 
-.div_mercedes {
-    /* padding-left: 40px; */
-    align-items: end;    
+header .container,
+footer .container {
+    max-width: 1450px;
+}
+
+.header_links_menu a {
+    font-size: 1.6rem;
+    padding: 0.5rem;
 }
 
 .navbar {
-    /* border-bottom: 1px solid gray; */
+    background-color: black !important;
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.navbar a {
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: white;
+}
+
+.navbar_below a {
+    margin-left: 2rem;
+}
+
+.box {
+    display: flex;
+    align-items: stretch;
+}
+
+
+.overlay p {
+    font-size: 1.2rem;
+    color: gray;
+}
+
+span {
+    font-size: 0.9rem;
+}
+
+.banner {
+    display: none;
+}
+
+.overlay {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 2;
+    top: 0;
+    left: 0;
+    background-color: rgba(0,0,0,0.9);
+    overflow-x: hidden;
+    transition: 0.5s;
+}
+
+.overlay-content {
+    position: relative;
+    top: 25%;
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.overlay a {
+    padding: 8px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+}
+
+.overlay a:hover, .overlay a:focus {
+    color: #f1f1f1;
+}
+
+.overlay .closebtn {
+    position: absolute;
+    top: 20px;
+    right: 45px;
+    font-size: 60px;
 }
 
 .nav a {
@@ -17,14 +95,39 @@ body {
     color: white; 
 }
 
-li .nav-link {
-    font-size: 1.7rem;
-    padding-right: 3.5rem;
+.nav li {
+    font-size: 4rem;
+}
+
+.carousel-caption {
+    left: 6%;
+}
+
+.carousel_h1 {
+    font-size: 3rem;    
+    font-weight: 700;
+}
+
+.carousel_p {
+    margin-top: 0px !important;
+}
+
+.carousel-caption .carousel_p {
+    font-size: 1.3rem;
+    font-weight: 700;
+} 
+
+.carousel-caption p {
+    margin-bottom: 0.3rem;
 }
 
 
-main {
-    margin-top: 5rem;
+li .nav-link {
+    font-size: 1.7rem;
+}
+
+.nav_below .nav-item {
+    padding-right: 4rem;
 }
 
 .border {
@@ -40,30 +143,133 @@ main {
     padding-right: 2rem; 
 }
 
-
 .spare-category-col {
     text-align: center;
 }
 
-/* Blog */
+/* products category banners */
 
-.scroll-x-container {
-    overflow-x: scroll;
+.hero-image-cat {
+  background-image: var(--bg-hero);
+  background-repeat: no-repeat; 
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.carousel {
-    margin-top: 6rem;
+.hero-image_overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.hero-text {
+    z-index: 1; 
+}
+
+
+/* Shop */
+
+.card, .checkout {
+    min-height: 200px;
 }
 
 .card {
+    background-color: #282828;
     color: white;
-    background-color: transparent;
-    height: 16rem;
-    border: 1px solid white;
-    text-align: center;
 }
 
-.card-blog {
-    height: 16rem;
-    width: 20rem;
+.card a, .label {
+    color: white;
+}
+
+.banner .parent-div {
+    position: relative;
+}
+
+.banner .child-div {
+    position: absolute; 
+    bottom: 0; 
+}    
+
+
+@media screen and (max-width:780px) {
+
+    .navbar_logo {
+        width: 90%;
+    }
+
+    .box_logo_m {
+        margin-left: -3rem;
+    }
+    
+    .navbar_below {
+        display: none;
+    }
+
+    .carousel {
+        display: none;
+    }
+
+    .banner {
+        display: block;
+    }
+
+    .spare-category-col {
+        margin-bottom: 0.5rem;
+    }
+    
+    .b_logo_m, .b_logo_tr {
+        margin-right: -20rem; 
+    }
+
+    .heroi {
+        --bg-hero: url("../img/banner.jpg");        
+        background-image: var(--bg-hero);
+        background-size: cover; 
+        background-position: center; 
+        min-height: 60vh;
+        display: flex; 
+        justify-content: center; 
+    }
+
+    .banner-heroi-header {
+        justify-content: center;
+        text-align: center;
+        flex-direction: column;
+    }
+
+    .banner-heroi-container {
+        padding: 1rem;
+    }
+
+
+    .banner-heroi-header h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+    }
+
+    .banner-heroi-title {
+        height: 20rem;
+    }
+
+
+    /*
+
+    .heroi p {
+        font-weight: 700;
+    }
+
+    .heroi h1 {
+        font-size: 2.5rem;
+    } */
+
+    
+
 }

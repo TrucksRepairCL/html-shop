@@ -11,311 +11,287 @@
             rel="stylesheet"
             integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
             crossorigin="anonymous"/>
-            
-        <link rel="stylesheet" href="css/styles.css">
+
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">            
+            <link rel="stylesheet" href="css/styles.css">
     </head>
 
     <body>
-<nav class="navbar navbar-dark bg-black fixed-top">
-  <div class="container">
 
-    <img src="img/mercedes.png" class="mb-avatar">
+    <header class="header p-3 border-bottom">
+    <nav class="navbar navbar-dark">
+        <div class="container">
+            <div class="b_logo_m">
+                <img src="img/mercedes.png" class="navbar_logo">
+            </div>
+
+            <div class="b_logo_tr">
+                <a href="index.html" class="navbar-brand">
+                    <img src="img/trucksrepair.png" class="navbar_logo">
+                </a>                
+            </div>
+
+            <div class="header_links_menu"> 
+                <a class="bi bi-cart-fill" href="cart.html"></a>
+                <a class="bi bi-list" onclick="openNav()"></a>                      
+            </div>                    
+        </div>
+    </nav>
+
+    <nav class="navbar navbar_below mt-4">
+        <div class="container">
+            <div class="box"></div>
+                <div class="box text"> 
+                    <a href="">Repuestos</a>
+                    <a href="">Campañas</a>
+                    <a href="">Ofertas</a>
+                    <a href="">Servicios</a>
+                    <a href="">Contacto</a>
+                </div>
+                <div class="box"> 
+                    <p>Busca tu repuesto aquí..</p>
+                </div>                                        
+        </div>
+    </nav>
+
+    <div id="myNav" class="overlay">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <div class="overlay-content">
+            <p>Busca tu repuesto aqui...</p>
+            <a href="#">Repuestos</a>
+            <a href="#">Campañas</a>
+            <a href="#">Ofertas</a>
+            <a href="#">Servicios</a>
+            <a href="#">Contacto</a>
+            <hr>
+            <a href="#"><i class="bi bi-person-fill"></i> Mi Cuenta</a>
+            <a href="#"><i class="bi bi-heart"></i> Favoritos</a>
+            <a href="#"><i class="bi bi-cart-fill"></i> Carrito</a>
+        </div>
+    </div>   
+
+    </header>
+
+    <main class="mt-5">
+
+        <div class="carousel container">
+
+        <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                <img src="img/slide1.jpg" class="d-block w-100">
+                    <div class="carousel-caption text-start">
+                        <h1 class="carousel_h1">OPERACION</h1>
+                        <h1 class="carousel_h1">18</h1>
+                        </span><p class="carousel_p">MANTENTE EN MOVIMIENTO </p>
+                        <p>DESCUENTOS VALIDOS DEL 01.09 HASTA 01.10</p>
+                    </div>     
+                </div>
 
 
-    <a class="logo" href="/"><img src="img/trucksrepair.png" class="trucks-avatar"></a>
-  
-    <div class="offcanvas bg-black offcanvas-end" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
-      <div class="offcanvas-header">
-        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel"></h5>
-        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-      </div>
-      <div class="offcanvas-body">
-        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="/">INICIO</a>
-          </li>       
+                <div class="carousel-item">
+                <img src="img/red.jpg" class="d-block w-100">
+                    <div class="carousel-caption text-start">
+                        <h1 class="carousel_h1"></h1>
+                        <h1 class="carousel_h1"></h1>
+                        <p class="carousel_p">Estas fiestas patrias</p>
+                        <p class="carousel_p">Tendremos grandes sorpresas para ustedes</p>
+                    </div> 
+                </div> 
 
-          <li class="nav-item">
-            <a class="nav-link" href="/acerca">QUIENES SOMOS</a>
-          </li>
-
-          <li class="nav-item">
-            <a class="nav-link" href="https://listado.mercadolibre.cl/_CustId_797727679" target="_blank">TIENDA</a>
-          </li>
-
-          <li class="nav-item">
-            <a class="nav-link" href="/blog">BLOG</a>
-          </li>          
-          
-          <li class="nav-item">
-            <a class="nav-link" href="/contacto">CONTACTO</a>
-          </li>
-          
-        </ul>
-      </div>
-    </div>
-
-    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    
-  </div>
-</nav>
-
-        <main>
-
-            <ul class="nav justify-content-center border mt-5">
+            </div>
 
             <!-- 
-                <li class="nav-item">
-                    <a class="nav-link" href="cards-bs5.html">Novedades</a>
-                </li> 
-            -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button> --> 
+            </div>            
+        </div>        
 
-                <li class="nav-item">
-                    <a class="nav-link" href="#">Repuestos</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#">Campañas</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#">Ofertas</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#">Servicios</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#">Contacto</a>
-                </li>                                   
-            </ul>
-            
-
-            <div class="container mt-4">
-                <form class="text-center">
-                    <div class="row">
-
-                        <div class="col-lg-4">
-                            <input type="text" class="form-control" name="inputName" id="inputName" placeholder="Busca tu repuesto aqui"/>                            
-                        </div>
-                        <div class="col-lg-4">
-                            <button class="btn btn-secondary">Modelo</button>
-                        </div>
-                        <div class="col-lg-4">
-                            <button class="btn btn-secondary">Año</button>
-                        </div>
-                        
-                    </div>
-                </form>
-            </div>
-            
-        <div class="container-fluid mt-5">
-            <div class="p-5 mb-4 border">
-                <div class="container-fluid py-5">
-
-                    <div class="row justify-content-center align-items-center g-2">
-                        <div class="col">
-                            <h1 class="display-5 fw-bold text-danger">MES DEL CAMIONERO</h1>
-                            <h2>Tu camino deja huella</h2>                            
+        <article class="banner heroi py-5"> 
+    
+                <div class="banner-heroi-container">
+                    <header class="banner-heroi-header">
+                        <div class="banner-heroi-title">
+                            <h1>OPERACION 18</h1>  
+                            <h2>Mantente en movimiento</h2>
+                            <p>Ofertas validas desde el 01.09 - 01.10</p>
                         </div>
 
-                        <div class="col">
-                            <h1>Revisa nuestras ofertas</h1>
-                            <button class="btn btn-danger">Aqui</button>
-                        </div>
-                    </div>
-        
-
+                        <nav class="banner-heroi-nav">
+                            <div class="d-grid gap-2">
+                                <button type="button" class="btn btn-outline-light">VER OFERTAS</button>
+                            </div>                            
+                        </nav>
+                    </header>
                 </div>
-            </div>
-            
-        </div>  
+           
+        </article>
+
 
         <div class="spare-category-grid container">
 
             <div class="spare-category-row row">
-
-                <a href="categoria.html" class="mb-5">CATEGORIAS</a>                
-
                 <div class="spare-category-col col-lg-4">
-
                     <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-secondary">
-                            Refrigeracion
-                        </button>
+                        <a button type="button" class="btn btn-dark" href="categoria_r1.html">
+                            <h5>Refrigeracion</h5>
+                        </a>
                     </div>
-                    
                 </div>
 
                 <div class="spare-category-col col-lg-4">
-
                     <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-secondary">
-                            Frenos
-                        </button>
-                    </div>
-                    
+                        <a button type="button" class="btn btn-dark" href="categoria_r1.html">
+                            <h5>Frenos</h5>
+                        </a>
+                    </div>                    
                 </div>
 
                 <div class="spare-category-col col-lg-4">
-
                     <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-secondary">
-                            Motor
-                        </button>
+                        <a button type="button" class="btn btn-dark" href="categoria_r1.html">
+                            <h5>Motor</h5>
+                        </a>
                     </div>
-                    
                 </div>
 
             </div>            
 
             <div class="spare-category-row row mt-3">
-
                 <div class="spare-category-col col-lg-4">
-
                     <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-secondary">
-                            Caja
-                        </button>
+                        <a button type="button" class="btn btn-dark" href="categoria_r2.html">
+                            <h5>Caja</h5>
+                        </a>
                     </div>
-                    
                 </div>
 
                 <div class="spare-category-col col-lg-4">
-
                     <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-secondary">
-                            Correa
-                        </button>
+                        <a type="button" class="btn btn-dark" href="categoria_r2.html">
+                            <h5>Correas</h5>
+                        </a>
                     </div>
-                    
                 </div>
 
                 <div class="spare-category-col col-lg-4">
-
                     <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-secondary">
-                            Externos
-                        </button>
+                        <a button type="button" class="btn btn-dark" href="categoria_r2.html">
+                            <h5>Externos</h5>
+                        </a>
                     </div>
-                    
                 </div>
 
             </div>   
 
             <div class="spare-category-row row mt-3">
-
                 <div class="spare-category-col col-lg-4">
-
                     <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-secondary">
-                            Modulos
-                        </button>
+                        <a button type="button" class="btn btn-dark" href="categoria_r3.html">
+                            <h5>Modulos</h5>
+                        </a>
                     </div>
-                    
                 </div>
 
                 <div class="spare-category-col col-lg-4">
-
                     <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-secondary">
-                            Electricos
-                        </button>
+                        <a button type="button" class="btn btn-dark" href="categoria_r3.html">
+                            <h5>Electricos</h5>
+                        </a>
                     </div>
-                    
                 </div>
 
                 <div class="spare-category-col col-lg-4">
-
                     <div class="d-grid gap-2">
-                        <button type="button" class="btn btn-secondary">
-                            Accesorios
-                        </button>
+                        <a button type="button" class="btn btn-dark" href="categoria_r3.html">
+                            <h5>Accesorios</h5>
+                        </a>
                     </div>
-                    
                 </div>
-
             </div>   
-
 
         </div>
 
-
-
         <div class="text-center">
-
             <h2 class="mt-5">Productos destacados</h2>
             <span class="text-danger">Tenemos lo mejor para ti</span>
-
             <div class="container">
-
                 <div class="row mt-3">
-
-                    <div class="col-lg border">i1</div>
-                    <div class="col-lg border">i2</div>
-                    <div class="col-lg border">i3</div>
-
+                    <div class="col-lg">i1</div>
+                    <div class="col-lg">i2</div>
+                    <div class="col-lg">i3</div>
                 </div>                
-
-
             </div>
 
 
             <h2 class="mt-5">Mas vendidos</h2>
             <span class="text-danger">Preferidos por nuestros clientes</span>
-            
             <div class="container">
-
                 <div class="row mt-3">
-
-                    <div class="col-lg border">i1</div>
-                    <div class="col-lg border">i2</div>
-                    <div class="col-lg border">i3</div>
-
+                    <div class="col-lg">i1</div>
+                    <div class="col-lg">i2</div>
+                    <div class="col-lg">i3</div>
                 </div>                
-
-
             </div>            
-
 
             <h2 class="mt-5">Rebajas</h2>
             <span class="text-danger">Descubre los mejores precios</span>
             
-            <div class="container">
-
-                <div class="row mt-3">
-
-                    <div class="col-lg border">i1</div>
-                    <div class="col-lg border">i2</div>
-                    <div class="col-lg border">i3</div>
-
-                </div>                
-
-
-            </div>            
-        
+            
         
         </div>
-
-
         </main>
-        <footer>
 
 
+    <footer>
+        <hr>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg mt-3"><img class="mt-4" src="img/trucksrepair.png"></div>
+                    <div class="col-lg mt-4"><h4 class="mt-3">Un mundo de repuestos y servicios para tu camión</h4></div>
+                </div>
+                
+                    <div class="row mt-5">
+                        <div class="container"><h5>Región / Idioma actual</h5><br></div>
+                    </div>
 
-            
-        </footer>
+                    <div class="row">
+                        <div class="container">
+                            <h6>Chile / Español </h6>              
+                        </div>
+                    </div>
+                    
+                    <div class="row mt-3">
+                        <div class="col-lg p-3">
+                            <h5>Ubicacion y contacto</h5>
+                            <a href="/contacto"><button type="button" class="btn btn-lg btn-dark">Contáctanos</button>        </a>
+                        </div>
+
+                        <div class="col-lg p-3"><h5>Redes sociales</h5></div>  
+                    </div>        
+            </div>            
+    </footer>
+        
         <!-- Bootstrap JavaScript Libraries -->
-        <script
-            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
-            crossorigin="anonymous"
-        ></script>
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous">
+        </script>
 
-        <script
-            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
-            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
-            crossorigin="anonymous"
-        ></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+" crossorigin="anonymous">
+        </script>
+
+        <script src="js/script.js"></script>        
     </body>
 </html>
